@@ -1,0 +1,15 @@
+{
+  name: 'Hugo Bernard',
+  email: 'hugobernard_mwt5l2p2@testuser.com',
+  gender: 'Male',
+  status: 'active'
+}
+Status Code: 201 
+Status Text: Created
+{
+  id: 8719624,
+  name: 'Hugo Bernard',
+  email: 'hugobernard_mwt5l2p2@testuser.com',
+  gender: 'male',
+  status: 'active'
+}
