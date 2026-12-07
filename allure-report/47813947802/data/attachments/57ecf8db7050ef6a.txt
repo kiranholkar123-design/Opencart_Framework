@@ -1,0 +1,15 @@
+{
+  name: 'Sneha Joshi',
+  email: 'snehajoshi_mxd7l4cz@testuser.com',
+  gender: 'Female',
+  status: 'active'
+}
+Status Code: 201 
+Status Text: Created
+{
+  id: 8729619,
+  name: 'Sneha Joshi',
+  email: 'snehajoshi_mxd7l4cz@testuser.com',
+  gender: 'female',
+  status: 'active'
+}
